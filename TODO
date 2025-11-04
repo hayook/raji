@@ -1,0 +1,7 @@
+
+- Cache by reciter: so that you can have two versions of the same verse in cache by different identifier
+- Improve the player (add controlers)
+- requests error handling
+- Add a command to render the verse text
+- Add verses names to the `i` command
+- Add args to the commands (i.e. `n +5` to the fifth next verse)
